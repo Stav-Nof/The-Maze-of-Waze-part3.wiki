@@ -19,8 +19,8 @@ This method also sets colors and all what is linked to graphics and visualizatio
 * manualGame- This method enables the user to choose which level he wants to play. Depending on the level, the graph will be loaded with its fruits and Robots. In this mode, the user can choose from where he wants to move the robots to.
 This method will use other methods in order to set everything in place. 
 
-* automaticGame- This method enables the user to choose which level he wants to play but doesn't give him the choice to move the robots. Everything is done in an automatic manner.  
-
+* automaticGame-  Automatically runs the game by doing many different actions.The graphic interface gives the player to choose wich level he would like to play,all the rest is automatically decided by the server. We can see in this method that we call the server in order to move the robots and the fruits. Mostly, the game is ran by the help of the server.
+ 
 * addManualRobots- Like its name says, this method enables the user to add Robots manually. The function allow the user to place the robots on a specific node by giving it's key number.
 
 * levelSelect- Returns an integer and allows the user to select a specific level from the 24 levels existing.
@@ -28,6 +28,8 @@ This method will use other methods in order to set everything in place.
 * startGameManual- This methods is used by the manualGame function above, it enables the user to select a destination node to go to.
 
 * startGameautomatic- This methods is used by the automaticGame function above, this function will start the game and every action is done automatically : how the robots move, how the fruits are set on the graph ,etc...
+
+* moveGame- This method is one of the components in order to refresh the screen while the game is Running.
 
 * nextNode- This method calculates to which node each robot has to go to.
 
@@ -39,3 +41,8 @@ This method will use other methods in order to set everything in place.
 
 * run- If the selected mode was "manual", the threads in charge will be in action to run the game in manual mode.
  If the selected mode was automatic, the game will run through different threads.
+
+* yourScore- This method displays on the graphic interface the level that the player is currently at, the function calls to the currentStage function (from score class) in order to get the stage.
+According to the id entered, the function will return the current level.
+
+* globalScore- This function shows, for each stage and according to the ID entered, the position of this player compared to the other players in the class.
